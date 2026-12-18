@@ -33,7 +33,7 @@
             "Docker",
             "GitHub Actions"
         ],
-        "active": true,
+        "active": false,
         "order": 2
     },
     {
